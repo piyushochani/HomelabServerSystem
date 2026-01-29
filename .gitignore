@@ -1,0 +1,23 @@
+# Environment variables with secrets
+.env
+
+# Data directories (contains persistent data)
+data/
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*.backup
+*.bak
+*.tar.gz
