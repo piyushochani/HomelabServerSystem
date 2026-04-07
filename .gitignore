@@ -1,13 +1,25 @@
-# Environment variables with secrets
+# Secrets
 .env
 
-# Data directories (contains persistent data)
+# Persistent data volumes
 data/
+media_root/
+
+# Database files
+*.db
+
+# Embedded repos (use submodule if needed)
+picoclaw/
 
 # Logs
 *.log
 
-# OS specific
+# Backup archives
+*.tar.gz
+*.backup
+*.bak
+
+# OS
 .DS_Store
 Thumbs.db
 
@@ -16,8 +28,3 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
-
-# Backup files
-*.backup
-*.bak
-*.tar.gz
